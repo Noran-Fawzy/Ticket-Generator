@@ -185,84 +185,10 @@ position: relative;
     z-index: 1;
 }
 
-/* -------------------Media Query------------------- */
-@media (max-width: 768px) {
-    body {
-        padding: 15px;
-        flex-direction: column;
+@media (max-width: 1200px) {
+    .corner-line,
+    .line-bottom {
+        display: none !important;
+        visibility: hidden !important;
     }
-
-    .ticket {
-        width: 200px;
-        padding: 80px 40px;
-        margin: 30px auto;
-        background-size: cover;
-    }
-
-    h1 {
-        font-size: 2rem;
-    }
-
-    .image h2 {
-        font-size: 26px;
-        bottom: 390px;
-    }
-
-    .image p {
-        font-size: 15px;
-        bottom: 420px;
-    }
-
-    .ticket-left img {
-        width: 90px;
-        height: 90px;
-        right: 60px;
-        top: 50px;
-    }
-}
-
-.corner-circle,
-.corner-line,
-.line-bottom,
-.top-circle {
-display: none;
-}
-
-@media (max-width: 480px) {
-    .ticket {
-        width: 100%;
-        padding: 60px 20px;
-    }
-
-    h1 {
-        font-size: 1.6rem;
-    }
-
-    .image h2 {
-        font-size: 22px;
-        bottom: 330px;
-    }
-
-    .image p {
-        font-size: 14px;
-        bottom: 360px;
-    }
-
-    .ticket-left img {
-        width: 80px;
-        height: 80px;
-        right: 50px;
-        top: 40px;
-    }
-
-    .ticket-right {
-        font-size: 16px;
-    }
-}
-
-.corner-circle,
-.corner-line,
-.line-bottom,
-.top-circle {
-display: none;
 }

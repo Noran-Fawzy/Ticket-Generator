@@ -54,7 +54,6 @@
         document.getElementById('nameOnTicket').textContent = params.get('name');
         document.getElementById('githubOnTicket').textContent = "@" + params.get('github');
         
-
         const avatarData = sessionStorage.getItem('avatar');
         if (avatarData) {
             document.getElementById('userAvatar').src = avatarData;

@@ -229,7 +229,11 @@ button:hover {
     color: white;
 }
 
-/* -------------------Media Query------------------- */
+.corner-line,
+.line-bottom {
+    display: block;
+    visibility: visible;
+}
 
 @media (max-width: 768px) {
     body {
@@ -237,24 +241,17 @@ button:hover {
         flex-direction: column;
     }
 
-.upload-box,
-input,
-button {
-    width: 300px;
-    max-width: 400px;
-}
+    .upload-box,
+    input,
+    button {
+        width: 300px;
+        max-width: 400px;
+    }
 
     h1 {
         font-size: 1.8rem;
     }
-
-    .corner-circle,
-    .corner-line,
-    .line-bottom,
-    .top-circle {
-        display: none;
-    }
-
+   
     .upload-box span img {
         left: 50%;
         transform: translateX(-50%);
@@ -286,9 +283,11 @@ button {
     }
 }
 
-.corner-circle,
-.corner-line,
-.line-bottom,
-.top-circle {
-display: none;
+@media (max-width: 1200px) {
+
+    .corner-line,
+    .line-bottom {
+        display: none !important;
+        visibility: hidden !important;
+    }
 }
